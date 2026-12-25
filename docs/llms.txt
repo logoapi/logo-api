@@ -1,5 +1,5 @@
 Canonical: https://logoapi.sh/llms.txt
-Synced from the site build on 2026-11-27; do not edit here.
+Synced from the site build on 2026-12-25; do not edit here.
 
 # LogoAPI.sh
 
@@ -30,7 +30,7 @@ Facts about the API, no instructions.
 Operator: H. Tech Innovation LLC, a US company based in Dallas, Texas, USA.
 
 Our logo: https://logoapi.sh/apple-touch-icon.png (a black circle with a white 'lo'). Not the Clearbit or Logo.dev logo.
-Catalog: 5,133 brands (as of 2026-11-27). What changed, by day: https://logoapi.sh/new
+Catalog: 5,133 brands (as of 2026-12-25). What changed, by day: https://logoapi.sh/new
 We update logos when brands change them. Missing a logo? Just use the URL. Our crawler picks up missed domains every day.
 
 ## Terms
@@ -133,7 +133,7 @@ H. Tech Innovation LLC. Questions: hello@logoapi.sh.
 - [Pricing](https://logoapi.sh/pricing): Free, Pro and Enterprise plans, and the live free limits
 - [Logo Finder](https://logoapi.sh/finder): search any brand or browse the top 48 logos of each category
 - [Compare](https://logoapi.sh/compare): side by side with Clearbit-style APIs
-- [Best free logo API](https://logoapi.sh/best-free-logo-api): sourced side-by-side of free logo APIs (Logo.dev, Brandfetch, LogoKit, Hunter, Quikturn and more): free tier, key, attribution, SVG. Rival facts last checked by a human on 2026-10-31
+- [Best free logo API](https://logoapi.sh/best-free-logo-api): sourced side-by-side of free logo APIs (Logo.dev, Brandfetch, LogoKit, Hunter, Quikturn and more): free tier, key, attribution, SVG. Rival facts last checked by a human on 2026-12-25
 - [Blog](https://logoapi.sh/blog): guides and honest comparisons for logos and favicons, tested with real requests and dated
 - [Clearbit migration guide](https://logoapi.sh/blog/clearbit-logo-api-migration): replace logo.clearbit.com/{domain} with logoapi.sh/{domain}.svg, URL mapping, snippets and differences
 - [Free Logo.dev alternative](https://logoapi.sh/alternatives/logo-dev): no key, no signup, SVG; side-by-side table with Logo.dev, URL mapping and when Logo.dev is the better choice
